@@ -1,0 +1,19 @@
+{
+  "owners": ["PanEsZ"],
+  "catalog": {
+    "cape_vexro_og": { "name": "Peleryna VEXRO OG", "rarity": "LEGENDARY", "type": "cape", "url": "https://githubusercontent.com" },
+    "cape_event": { "name": "Peleryna Zwycięzcy Eventu", "rarity": "EVENT", "type": "cape", "url": "https://githubusercontent.com" },
+    "hat_santa": { "name": "Czapka Mikołaja", "rarity": "EVENT", "type": "hat" },
+    "wings_vexro": { "name": "Skrzydła VEXRO", "rarity": "MYTHIC", "type": "wings" }
+  },
+  "players": {
+    "PanEsZ": {
+      "rank": "OWNER",
+      "rank_color": "#a855f7",
+      "unlocked": ["cape_vexro_og", "cape_event", "hat_santa", "wings_vexro"],
+      "equipped_cape": "cape_vexro_og",
+      "equipped_hat": "hat_santa",
+      "equipped_wings": "wings_vexro"
+    }
+  }
+}
