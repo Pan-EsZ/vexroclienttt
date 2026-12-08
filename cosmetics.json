@@ -17,7 +17,7 @@
     },
     "chdypatyk123": {
       "unlocked": ["cape_event"],
-      "equipped_cape": "cape_event"
+      "equipped_cape": ["cape_event","hat_santa"]
     }
   }
 }
