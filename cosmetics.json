@@ -1,26 +1,10 @@
 {
-  "owners": ["bart240"],
+  "owners": ["chdypatyk123"],
   "catalog": {
     "cape_vexro_og": { "name": "Peleryna VEXRO OG", "grant": "Vexro Client", "message": "bart240 otrzymał kosmetyk: Peleryna VEXRO OG!", "rarity": "LEGENDARY", "type": "cape" },
     "cape_event": { "name": "Peleryna Zwycięzcy Eventu", "grant": "CHDYPATYK123", "message": "bart240 otrzymał kosmetyk: Peleryna CHDYPATYK123!", "rarity": "EVENT", "type": "cape" },
     "hat_santa": { "name": "Czapka Mikołaja", "grant": "Czapka Mikołaja", "message": "bart240 otrzymał kosmetyk: Czapka Mikołaja!", "rarity": "EVENT", "type": "hat" },
     "wings_vexro": { "name": "Skrzydła VEXRO", "grant": "Anielskie", "message": "bart240 otrzymał kosmetyk: Skrzydła Anielskie!", "rarity": "MYTHIC", "type": "wings" }
-  },
-  "players": {
-    "bart240": {
-      "rank": "OWNER",
-      "rank_color": "#a855f7",
-      "unlocked": ["cape_vexro_og", "cape_event", "hat_santa", "wings_vexro"],
-      "equipped_cape": "cape_vexro_og",
-      "equipped_hat": "hat_santa",
-      "equipped_wings": "wings_vexro"
-    }
-  }
-}
-{
-  "owners": ["chdypatyk123"],
-  "catalog": {
-    "cape_vexro_og": { "name": "Peleryna VEXRO OG", "grant": "Vexro Client", "message":masz boss:)},
   },
   "players": {
     "chdypatyk123": {
